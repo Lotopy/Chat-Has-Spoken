@@ -6,7 +6,7 @@
   <a href="https://github.com/Lotopy/Chat-Has-Spoken/raw/refs/heads/main/promo/Chat-Has-Spoken.mp4"><img src="promo/demo.gif" width="288" alt="A knight dies carrying 12 health potions. Chat asks if the streamer is saving them for the afterlife."></a>
 </p>
 
-**[Watch the 20-second concept video with sound](https://github.com/Lotopy/Chat-Has-Spoken/raw/refs/heads/main/promo/Chat-Has-Spoken.mp4)** · [Download ZIP](https://github.com/Lotopy/Chat-Has-Spoken/archive/refs/heads/main.zip) · [Try the offline demo](#try-it-without-a-twitch-account)
+**[Watch the 20-second concept video with sound](https://github.com/Lotopy/Chat-Has-Spoken/raw/refs/heads/main/promo/Chat-Has-Spoken.mp4)** · [Download v0.1.0 ZIP](https://github.com/Lotopy/Chat-Has-Spoken/releases/download/v0.1.0/Chat-Has-Spoken-v0.1.0-community.zip) · [Try the offline demo](#try-it-without-a-twitch-account)
 
 The video uses scripted chat. In live mode, viewers type `!take`, AI combines their replies, and you approve the answer before it appears in OBS.
 
