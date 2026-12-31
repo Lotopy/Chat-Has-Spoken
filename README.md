@@ -2,6 +2,14 @@
 
 **What if you could ask Twitch chat a question and hear everyone answer together?**
 
+<p align="center">
+  <a href="https://github.com/Lotopy/Chat-Has-Spoken/raw/refs/heads/main/promo/Chat-Has-Spoken.mp4"><img src="promo/demo.gif" width="288" alt="A knight dies carrying 12 health potions. Chat asks if the streamer is saving them for the afterlife."></a>
+</p>
+
+**[Watch the 20-second concept video with sound](https://github.com/Lotopy/Chat-Has-Spoken/raw/refs/heads/main/promo/Chat-Has-Spoken.mp4)** · [Download ZIP](https://github.com/Lotopy/Chat-Has-Spoken/archive/refs/heads/main.zip) · [Try the offline demo](#try-it-without-a-twitch-account)
+
+The video uses scripted chat. In live mode, viewers type `!take`, AI combines their replies, and you approve the answer before it appears in OBS.
+
 This is the first project I’m sharing like this! I built Chat Has Spoken because I wanted to give streamers a way to hear what their community thinks.
 
 **Free for streamers, including monetized channels.** You can also fork it and share your own version for free. Please [read the community license](LICENSE) before redistributing it. Selling the software or charging for access requires separate written permission.
